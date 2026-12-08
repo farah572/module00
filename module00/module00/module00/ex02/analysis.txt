@@ -1,0 +1,24 @@
+1. NOTICE PERIOD IN THE LEASE
+The lease requires a notice period of three (3) months (Article 6.1 — Notice Given by the Tenant).
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s): 
+  1. The rented flat is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the Appendix to Book II, Title I of the Housing Code.
+  2. The tenant is being relocated by their employer (Lumio is moving its headquarters from Light City to Magrathea, and the tenant is following the company).
+- Article(s) of the Housing Code: Article L-213 (specifically paragraphs 1° and 2°, along with the Appendix listing high-demand rental areas)
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in 0 days (if delivered by hand against a signed receipt) or approximately 2 to 5 days (if sent by recorded delivery with acknowledgement of receipt to Vogsphere)
+- Earliest possible departure: in 1 month (exact date depends on the date the landlord receives the letter, plus 1 calendar month)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-214, the one-month reduced notice period begins on the exact day the landlord receives the notice letter (provided the reason and supporting proof are enclosed per Article L-213). Because 5 weeks equals roughly 35 days and 1 month is 30–31 days, sending the notice today allows the notice period to end before or right around your 5-week move—especially if delivered quickly or if you account for minimal postal transit time—meaning you will not have to pay extra rent after moving.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 — Method of Payment | Requires the tenant to pay the rent exclusively by direct debit from their bank account. | Article L-220, paragraph a |
+| Article 4.2 — Late Payment | Imposes an automatic penalty equal to 10% of the rent per week of delay for any late payment. | Article L-220, paragraph b |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, partner of Vogsphere Lettings. | Article L-220, paragraph d |
+| Article 7.5 — Pets | Strictly forbids keeping any pet whatsoever in the home (without limiting the ban to dangerous species). | Article L-220, paragraph c |

@@ -1,0 +1,164 @@
+MESSAGE 1
+
+-Tool used:
+Gemini Ai 
+
+-Origial prompt :
+write me email to my boss
+
+-Result:
+
+Subject: Quick Update / Follow-Up
+
+Hi [Boss's Name],
+
+I hope you're having a good week.
+
+I wanted to reach out regarding [insert topic/project] and provide a quick update on where things stand. Currently, [insert brief status update or key point]. 
+
+Could we briefly connect [today/tomorrow/at your convenience] to discuss [specific question, approval needed, or next steps]? 
+
+Please let me know what time works best for you.
+
+Best regards,
+
+[Your Name]
+
+
+- Improved prompt:
+write me an email to my boss(Marek): my name is farah ,iam Project manager at Lumio, a 40-person company that makes lamps and
+light fittings,the goal of my email is: iwant to ask  my boss(Marek) how lumio's move to Magrathea will work (when is the axact date and time ,
+what everyone has to prepair what is covered )
+let the email be in formal way
+write me the answer in acode block 
+
+-Result:
+Subject: Logistics and Preparation Details: Lumio Headquarters Relocation to Magrathea
+
+Dear Marek,
+
+I hope this email finds you well.
+
+As we approach our upcoming relocation from Light City to Magrathea in five weeks, I am writing to request clarification on the logistics and timeline for the move so that I can plan accordingly—both personally and for the ongoing AUBE range launch.
+
+Specifically, could you please confirm the following details?
+
+1. Exact Schedule: What are the confirmed dates and times for the official move and when are we expected to begin operations at the new Magrathea headquarters?
+2. Employee Preparation: What specific tasks, equipment packing, or administrative steps does each team member need to complete prior to departure?
+3. Relocation Coverage: Which moving and travel expenses are covered by Lumio for relocating employees and their households, and what is the procedure for submitting or claiming them?
+
+Having this information will greatly help me coordinate my schedule and ensure a smooth transition for my team and family. 
+
+Thank you in advance for your guidance, and please let me know if it would be helpful to discuss this briefly in person.
+
+Best regards,
+
+Farah
+Project Manager
+Lumio
+
+- What made the difference:
+When i write a very genarl prompt with no details it give me a simple email that i can use it as a sample and fill it with my infrmation 
+and when i write a better propmt with information about my work the Ai gives me a better email with a formal language and contains all the imporntant informations 
+
+
+MESSAGE 2
+- Tool used:
+Gemini Ai 
+
+- Original prompt:
+give me dinner ideas 
+
+- Result:
+1. Sheet-Pan Lemon Herb Chicken & Roasted Vegetables
+   - Chicken breasts, broccoli florets, baby potatoes, and bell peppers tossed in olive oil, garlic, and Italian herbs, baked on one pan.
+
+2. One-Pot Creamy Tomato & Spinach Pasta
+   - Penne simmered directly in vegetable broth, crushed tomatoes, garlic, and parmesan, finished with fresh baby spinach.
+
+3. Quick Beef & Broccoli Stir-Fry
+   - Thinly sliced beef and broccoli florets seared in a soy-ginger-garlic glaze, served over steamed rice.
+
+4. Black Bean & Sweet Potato Tacos
+   - Warm tortillas filled with roasted spiced sweet potatoes, black beans, avocado slices, and a squeeze of lime.
+
+5. Baked Salmon with Couscous & Asparagus
+   - Honey-mustard glazed salmon fillets baked alongside asparagus spears, served over fluffy 5-minute couscous.
+
+- Improved prompt:
+give me some dinner ideas for my dinner:
+i want a suggestions for a meal for my household of 4, including 2 children ,quick to make between two moving boxes .
+give me the answer in a code block
+
+- Result:
+Quick Dinner Ideas for a Household of 4 (Including 2 Kids) Between Moving Boxes:
+
+1. Cheesy Chicken & Veggie Quesadillas
+- Use pre-cooked or quick-pan-seared chicken strips, shredded mild cheese, and finely diced bell peppers or corn inside flour tortillas.
+- Crisp in a skillet for 2–3 minutes per side and slice into kid-friendly wedges; serve with mild salsa or yogurt dip on the side.
+- Prep/cook time: ~15 minutes.
+
+2. One-Pot Pasta with Tomato Sauce & Peas
+- Boil short pasta (like penne or macaroni) and stir in jarred tomato/marinara sauce plus frozen peas during the last few minutes so everything cooks in one pot.
+- Top with grated cheese or serve plain with a side of cucumber slices for picky eaters.
+- Prep/cook time: ~15–20 minutes.
+
+3. Build-Your-Own Rice & Egg Bowls (or Turkey/Bean Bowls)
+- Serve warm rice with quick scrambled or fried eggs (or warmed black beans/shredded chicken) and easy toppings in separate bowls: cucumber, cherry tomatoes, shredded cheese, and mild sauce.
+- Let the 9- and 6-year-olds assemble their own bowls so mealtime feels fun amid packing chaos.
+- Prep/cook time: ~15–20 minutes.
+
+- What made the difference:
+when i write more details in my propmpt about the number of my family the AI helped md me with receipes that is very easy to make and give me some optioms that the kids would love it  
+
+MESSAGE 3
+
+- Tool used:
+Gemini Ai 
+
+- Original prompt:
+explain pensions
+
+- Result:
+A pension is a retirement plan that provides a regular monthly income to a worker after they retire.
+
+How it works:
+1. Contributions: During an employee's working years, money is contributed to a pension fund—usually by the employer, the employee, or both.
+2. Investment: The fund invests these contributions over time so the money grows.
+3. Payout: Once the employee reaches retirement age, the pension plan pays them a steady income, typically for the rest of their life.
+
+Types of pensions:
+- Defined Benefit Plan: Promises a specific monthly payout based on factors like salary history and years of service.
+- Defined Contribution Plan: Payouts depend on how much money was contributed and how well the investments performed (e.g., a 401(k)).
+- State/Public Pension: Government-funded retirement income based on taxes or national insurance paid while working.
+How it works:
+- During a person's working years, money is regularly contributed to a pension fund—either by the employer, the employee, the government, or a combination of all three.
+- These funds are invested and managed over time so they grow.
+- Once the employee reaches retirement age, the pension plan pays out a steady, periodic income (usually monthly) for the rest of their life to help cover living expenses.
+
+- Improved prompt:
+can you explain pensions  simply to my 9-year-old, who is asking me why their grandmother doesn't work any more ,
+with simple words so she can understand it
+give me the answer in a code block
+
+- Result:
+Imagine every time Grandma went to work, she put a few coins into a giant, locked piggy bank—and her boss added a few extra coins too. 
+
+For many, many years, while Grandma worked hard, that piggy bank quietly filled up and grew bigger. Now that Grandma is older, she has unlocked that piggy bank! Instead of going to a job every day, the piggy bank gives her a little bit of money every month so she can buy groceries, pay for her house, and enjoy her free time with you. That special piggy bank is called a pension.
+
+- What made the difference
+when i explai to the AI that i want the answer to my 9 year old so it gives me an answer as a story with something that a 9 year old can undertsand 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
